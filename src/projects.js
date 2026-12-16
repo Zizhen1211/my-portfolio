@@ -12,11 +12,12 @@ const projects = [
     image: 'images/chahalo.png',
   },
   {
-    title: 'Lost Poster',
-    description: 'A poster webpage I made using Bootstrap.',
-    link: '#',
-    image: 'images/lost-poster.png',
-  },
+  title: 'Brick Breaker',
+  description:
+    'A three-level game originally made in Processing and adapted for the web using p5.js.',
+  link: 'https://zizhen1211.github.io/brick-breaker/',
+  image: 'images/brick-breaker.png',
+},
 ]
 
 export default projects
