@@ -1,0 +1,62 @@
+import Header from "./components/Header.jsx";
+import Footer from "./components/Footer.jsx";
+import Food from "./components/Food.jsx";
+import Card from "./components/Card.jsx";
+import AboutMeCard from "./components/AboutMeCard.jsx";
+import InterestCard from "./components/InterestCard.jsx";
+
+function App() {
+  return (
+    <div className="mx-auto max-w-5xl space-y-6 p-6">
+      <Header />
+
+      <main className="space-y-6">
+        <h2 className="text-2xl font-bold">Welcome to my website!</h2>
+        <Food />
+
+        <div className="grid gap-4 md:grid-cols-3">
+          <Card />
+          <Card />
+          <Card />
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2">
+          <AboutMeCard />
+          <InterestCard />
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
+function Header() {
+  return (
+    <header>
+      <h1>Zizhen Wu</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+  );
+}
+
+export default Header;
+
+function Footer() {
+  return (
+    <footer>
+      <p>&copy; 2026 Zizhen Wu. All rights reserved.</p>
+      <p>Thank you for visiting my website!</p>
+    </footer>
+  );
+}
+
+export default Footer;
