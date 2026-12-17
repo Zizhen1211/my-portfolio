@@ -2,13 +2,13 @@ const projects = [
   {
     title: 'The Missing Painting',
     description: 'An interactive story game about a missing painting.',
-    link: '#',
+    link: 'https://zizhen1211.github.io/story-game-zizhen/',
     image: 'images/missing-painting.png',
   },
   {
     title: 'ChaHalo Berkeley',
     description: 'A tea shop website I built with HTML and CSS.',
-    link: '#',
+    link: 'https://zizhen1211.github.io/chahalo-berkeley/',
     image: 'images/chahalo.png',
   },
   {
